@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CineScout - Find Movies Worth Watching</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header class="navbar">
+    <div class="nav-container">
+        <a href="#" class="logo">
+            <i class="fa-solid fa-film"></i>
+            <div class="logo-text-group">
+                <span class="logo-main">CineScout</span>
+                <span class="logo-sub">by sanskar</span>
+            </div>
+        </a>
+        
+        <input type="checkbox" id="nav-toggle" class="nav-toggle">
+        <label for="nav-toggle" class="nav-toggle-label">
+            <span></span>
+        </label>
+        <nav class="nav-links">
+           <a href="#" id="home-link" class="active">Home</a>
+            <a href="#">Movies</a>
+            <a href="#">Top Rated</a>
+            <a href="#" id="favorites-link">Favorites</a>
+        </nav>
+    </div>
+</header>
+
+    <section class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <span class="hero-badge">Discover Your Next Favorite Movie</span>
+            <h1 class="hero-heading">Find Movies Worth Watching</h1>
+            <p class="hero-subtitle">Explore ratings, genres, cast details and discover films from around the world.</p>
+            
+            <form class="search-container" onsubmit="event.preventDefault();">
+                <i class="fa-solid fa-magnifying-glass search-icon-left"></i>
+                <input type="text" class="search-input" placeholder="Search for movies, TV shows, or actors...">
+                <button type="submit" class="search-btn">
+                    <i class="fa-solid fa-clapperboard"></i> <span>Search</span>
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <section class="results-section">
+    <div id="results"></div>
+</section>
+
+    <main class="main-layout">
+
+        <section class="section genres-section">
+            <h2 class="section-title">Browse by Genre</h2>
+            <div class="genre-grid">
+                <div class="genre-card"><i class="fa-solid fa-burst"></i><span>Action</span></div>
+                <div class="genre-card"><i class="fa-solid fa-compass"></i><span>Adventure</span></div>
+                <div class="genre-card"><i class="fa-solid fa-face-laugh-squint"></i><span>Comedy</span></div>
+                <div class="genre-card"><i class="fa-solid fa-theater-masks"></i><span>Drama</span></div>
+                <div class="genre-card"><i class="fa-solid fa-ghost"></i><span>Horror</span></div>
+                <div class="genre-card"><i class="fa-solid fa-mask"></i><span>Thriller</span></div>
+                <div class="genre-card"><i class="fa-solid fa-user-astronaut"></i><span>Sci-Fi</span></div>
+                <div class="genre-card"><i class="fa-solid fa-wand-magic-sparkles"></i><span>Fantasy</span></div>
+                <div class="genre-card"><i class="fa-solid fa-cat"></i><span>Animation</span></div>
+                <div class="genre-card"><i class="fa-solid fa-handcuffs"></i><span>Crime</span></div>
+            </div>
+        </section>
+
+        <section class="section">
+            <h2 class="section-title">🔥 Trending This Week</h2>
+            <div class="movie-grid">
+                <div class="movie-card">
+                    <div class="poster-container">
+                        <img src="https://images.unsplash.com/photo-1536440136628-849c177e76a1?q=80&w=500&auto=format&fit=crop" alt="Movie Poster Placeholder" class="movie-poster">
+                    </div>
+                    <div class="movie-info">
+                        <h3 class="movie-title">The Dark Horizon</h3>
+                        <div class="movie-meta">
+                            <span class="movie-year">2026</span>
+                            <span class="movie-rating"><i class="fa-solid fa-star"></i> 8.6</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="movie-card">
+                    <div class="poster-container">
+                        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?q=80&w=500&auto=format&fit=crop" alt="Movie Poster Placeholder" class="movie-poster">
+                    </div>
+                    <div class="movie-info">
+                        <h3 class="movie-title">Cybernetic City</h3>
+                        <div class="movie-meta">
+                            <span class="movie-year">2025</span>
+                            <span class="movie-rating"><i class="fa-solid fa-star"></i> 7.9</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="movie-card">
+                    <div class="poster-container">
+                        <img src="https://images.unsplash.com/photo-1509198397868-475647b2a1e5?q=80&w=500&auto=format&fit=crop" alt="Movie Poster Placeholder" class="movie-poster">
+                    </div>
+                    <div class="movie-info">
+                        <h3 class="movie-title">Neon Dreams</h3>
+                        <div class="movie-meta">
+                            <span class="movie-year">2026</span>
+                            <span class="movie-rating"><i class="fa-solid fa-star"></i> 8.2</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="movie-card">
+                    <div class="poster-container">
+                        <img src="https://images.unsplash.com/photo-1478760329108-5c3ed9d495a0?q=80&w=500&auto=format&fit=crop" alt="Movie Poster Placeholder" class="movie-poster">
+                    </div>
+                    <div class="movie-info">
+                        <h3 class="movie-title">Echoes of Silence</h3>
+                        <div class="movie-meta">
+                            <span class="movie-year">2024</span>
+                            <span class="movie-rating"><i class="fa-solid fa-star"></i> 7.5</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <h2 class="section-title">⭐ Top Rated Movies</h2>
+            <div class="movie-grid">
+                <div class="movie-card">
+                    <div class="poster-container">
+                        <img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?q=80&w=500&auto=format&fit=crop" alt="Movie Poster Placeholder" class="movie-poster">
+                    </div>
+                    <div class="movie-info">
+                        <h3 class="movie-title">Chronicles of Time</h3>
+                        <div class="movie-meta">
+                            <span class="movie-year">2023</span>
+                            <span class="movie-rating"><i class="fa-solid fa-star"></i> 9.1</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="movie-card">
+                    <div class="poster-container">
+                        <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?q=80&w=500&auto=format&fit=crop" alt="Movie Poster Placeholder" class="movie-poster">
+                    </div>
+                    <div class="movie-info">
+                        <h3 class="movie-title">The Last Wanderer</h3>
+                        <div class="movie-meta">
+                            <span class="movie-year">2022</span>
+                            <span class="movie-rating"><i class="fa-solid fa-star"></i> 8.9</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="movie-card">
+                    <div class="poster-container">
+                        <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?q=80&w=500&auto=format&fit=crop" alt="Movie Poster Placeholder" class="movie-poster">
+                    </div>
+                    <div class="movie-info">
+                        <h3 class="movie-title">Vintage Noir</h3>
+                        <div class="movie-meta">
+                            <span class="movie-year">2021</span>
+                            <span class="movie-rating"><i class="fa-solid fa-star"></i> 8.8</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="movie-card">
+                    <div class="poster-container">
+                        <img src="https://images.unsplash.com/photo-1535498730771-e735b998cd64?q=80&w=500&auto=format&fit=crop" alt="Movie Poster Placeholder" class="movie-poster">
+                    </div>
+                    <div class="movie-info">
+                        <h3 class="movie-title">Shadow Kingdoms</h3>
+                        <div class="movie-meta">
+                            <span class="movie-year">2025</span>
+                            <span class="movie-rating"><i class="fa-solid fa-star"></i> 8.7</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section feature-section">
+            <h2 class="section-title centered">Why Choose CineScout</h2>
+            <div class="feature-grid">
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fa-solid fa-bolt"></i></div>
+                    <h3 class="feature-title">Fast Search</h3>
+                    <p class="feature-desc">Instant delivery of ratings, trailers, and stream locations with near-zero latency processing.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fa-solid fa-circle-info"></i></div>
+                    <h3 class="feature-title">Detailed Information</h3>
+                    <p class="feature-desc">Deep-dive into comprehensive metadata profiles, including full cast overviews, technical tracking, and reviews.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fa-solid fa-heart"></i></div>
+                    <h3 class="feature-title">Personal Favorites</h3>
+                    <p class="feature-desc">Curate your ultimate watchlists seamlessly across devices with responsive, dynamic tracking collections.</p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-brand">
+                <a href="#" class="logo">
+                    <i class="fa-solid fa-film"></i>
+                    <span>CineScout</span>
+                </a>
+                <p class="footer-desc">Your ultimate companion dashboard for modern movie curation. Discover global cinematic projects effortlessly.</p>
+            </div>
+            <div class="footer-links">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms of Service</a></li>
+                    <li><a href="#">Contact Support</a></li>
+                </ul>
+            </div>
+            <div class="footer-socials">
+                <h3>Connect With Us</h3>
+                <div class="social-icons">
+                    <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#"><i class="fa-brands fa-tiktok"></i></a>
+                    <a href="#"><i class="fa-brands fa-youtube"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 CineScout. Designed & Developed by Sanskar. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+   <script src="script.js"></script>
+</body>
+</html>
